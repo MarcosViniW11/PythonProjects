@@ -1,0 +1,15 @@
+fatiamento= frase[0:20:2] do primeiro ate o 20 caracter pulando em 2 em 2 letras
+lent(frase)=mostra todos os caracteres que vai ter dentro dessa estringue
+frase.conut('o')=mostra quantas letras o tem dentro da frase
+frase.fint('deo')= mostra quantas vezes e onde ele apareceu
+'curso'in frase= serve para mostrar se tem o curso dentro da frase com (true ou false)
+frase.replase('python','android')= nesse caso ele mudará a palavra encontrada (python) e vai trocala por (android)
+frase.upper()=oque ja é maiusculo ele mantem ja aquelas minusculas ele deixa em maiuscula
+frase.lower()= tem a mesma função da (.upper) porem oque ja esta em minuscula se mantem e aquelas que estão em maiusculas ele muda para minusculas
+frase.capitalize()= indentifica onde se inicia a primeira palavra e a deixa sua primeira letra em maiusculas
+frase.title()= indentifica onde cada palavra termina e finaliza e coloca todas as letras de inicio de palavras para maiusculas
+frase.strip()=indentifica onde a espaços no texto e os remove deixando "certinhas"
+frase.rstrip()=remove espaços da direita
+frase.lstrip()=remove os espaços da esquerda
+frase.split()=cria divisoes(ou repartições) onde possui espaços em sua frase
+'-'.join(frase)=cria espaços e deixa os traços nos espaços
