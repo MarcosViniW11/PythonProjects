@@ -1,0 +1,6 @@
+
+Marcos,8.5
+Ana,10.0
+Lucas,9.8
+Antonio,5.2
+Rafael,5.7
